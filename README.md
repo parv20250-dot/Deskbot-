@@ -37,6 +37,9 @@ passive buzzer that beeps on receiving a notification. The electrical wiring dia
 
 
 
+
+
+
 <img width="486" height="320" alt="final sch" src="https://github.com/user-attachments/assets/b107937d-55bc-4214-89b7-66b8655ee65f" />
 
 
