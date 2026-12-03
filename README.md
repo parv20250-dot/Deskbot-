@@ -94,7 +94,7 @@ Controls the OLED display and is responsible for showing if study mode on or off
 
 You can find the firmware:[Firmware link](https://github.com/parv20250-dot/Deskbot-/tree/main/Firmware)
 
-#### expressions 
+#### Expressions 
 Expressions are 
 
 
@@ -107,7 +107,7 @@ The firmware also handles button inputs and detects single presses, double press
 
 When you get a notification, the passive buzzer plays a beep.
 <img width="658" height="138" alt="image" src="https://github.com/user-attachments/assets/5eb2c848-ecbf-4e84-9882-122c2809cfde" />
-Add info here on firmware
+
 
 ## CASE
 The case has been designed on fusion , with lil cat ears to look like a cat, 4 small legs which can be attached to rubber feet (pieces of rubber) so as to avoid slipping. It also has a rounded body, it can be printed in one color with the details painted on later. It also features a paw print pattern on one side and sparkles on the other, however this will not be visible if printed in the same color as the body unless painted or coloured over and is subject to printer capabilities and accuracy. The ears also have to be painted 
