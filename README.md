@@ -106,7 +106,9 @@ These basically but stored as bmp arrays, they are randomly selcted and displaye
 The firmware also handles button inputs and detects single presses, double presses and long presses, it also connects to wifi and handles audio recording and formatting before uploading it to backend.
 
 When you get a notification, the passive buzzer plays a beep.
+
 <img width="658" height="138" alt="image" src="https://github.com/user-attachments/assets/5eb2c848-ecbf-4e84-9882-122c2809cfde" />
+Add your information to this part of the firmware
 
 
 ## CASE
