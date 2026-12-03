@@ -3,8 +3,11 @@
 <img width="247" height="277" alt="front view" src="https://github.com/user-attachments/assets/26344b46-2cf3-4420-837c-9a58104cda23" />
 
 The cat bot is an ai desk assistant that is
+
 -Compact
+
 -Aesthehic
+
 -Serves the added function of setting study hrs and replying to texts recieved during the study hours
 using Macrodroid.
 ## Button guide
