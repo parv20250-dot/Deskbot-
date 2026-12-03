@@ -48,6 +48,7 @@ The buttons are to be connected through wires, glued in place.
 ## Backend 
 The backend consists of several different files, that all come together to handle most of the ai related functions of the device.
 It has been written in Python by yours truly *bows dramatically and compiled on VS Code
+[Backend folder](https://github.com/parv20250-dot/Deskbot-/tree/main/backend)
 
 #### Tools-
 Search, browse and weather are the tools the ai model currently has access to.
@@ -83,6 +84,8 @@ NOTE- like backend while it has been debugged as much as I can it is untested an
 It runs on the ESP32. The firmware:-
 Controls the OLED display and is responsible for showing if study mode on or off, displaying texts, also shows random expressions when idle.
 
+[Firmware link](https://github.com/parv20250-dot/Deskbot-/tree/main/Firmware)
+
 #### expressions 
 Expressions are 
 
@@ -117,6 +120,7 @@ The below table showcases the components that are used and their costs.
 
 
 NOTE- For text features to work Macrodroid is also necessary, it is a paid application.
+##TO DO ADD MACRODROID DEETS 
 
 ## Credits
 This project has been made as a part of the Half Life Program in hack club, all the code has been written by me
