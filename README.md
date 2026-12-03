@@ -51,7 +51,9 @@ The buttons are to be connected through wires, glued in place.
 ## Backend 
 The backend consists of several different files, that all come together to handle most of the ai related functions of the device.
 It has been written in Python by yours truly *bows dramatically and compiled on VS Code
-[Backend folder](https://github.com/parv20250-dot/Deskbot-/tree/main/backend)
+
+
+You can find the backend files:[Backend folder](https://github.com/parv20250-dot/Deskbot-/tree/main/backend)
 
 #### Tools-
 Search, browse and weather are the tools the ai model currently has access to.
@@ -87,7 +89,7 @@ NOTE- like backend while it has been debugged as much as I can it is untested an
 It runs on the ESP32. The firmware:-
 Controls the OLED display and is responsible for showing if study mode on or off, displaying texts, also shows random expressions when idle.
 
-[Firmware link](https://github.com/parv20250-dot/Deskbot-/tree/main/Firmware)
+You can find the firmware:[Firmware link](https://github.com/parv20250-dot/Deskbot-/tree/main/Firmware)
 
 #### expressions 
 Expressions are 
@@ -104,6 +106,16 @@ When you get a notification, the passive buzzer plays a beep.
 <img width="658" height="138" alt="image" src="https://github.com/user-attachments/assets/5eb2c848-ecbf-4e84-9882-122c2809cfde" />
 Add info here on firmware
 
+## CASE
+The case has been designed on fusion , with lil cat ears to look like a cat, 4 small legs which can be attached to rubber feet (pieces of rubber) so as to avoid slipping. It also has a rounded body, it can be printed in one color with the details painted on later. It also features a paw print pattern on one side and sparkles on the other, however this will not be visible if printed in the same color as the body unless painted or coloured over and is subject to printer capabilities and accuracy. The ears also have to be painted 
+
+<img width="247" height="277" alt="front view" src="https://github.com/user-attachments/assets/0bb6c23a-636a-4447-a182-ab3005e45e87" />
+
+<img width="286" height="237" alt="side view 1" src="https://github.com/user-attachments/assets/3bbcaee7-3300-4eb2-9ee1-bb253e7ce6ab" />
+
+<img width="231" height="260" alt="side view 2" src="https://github.com/user-attachments/assets/3baadaad-02c6-4407-aee0-65a617941b9a" />
+
+You can find the CAD files:[CAD FILES](https://github.com/parv20250-dot/Deskbot-/tree/main/CAD%20files)
 
 
 ## BOM
